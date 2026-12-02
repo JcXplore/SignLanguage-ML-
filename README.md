@@ -144,3 +144,10 @@ with all outside network blocked.
 - **[Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/)** by the Braille
   Institute, SIL Open Font License: the app's typeface.
 - Built with [Expo](https://expo.dev) and React Native.
+
+## License
+
+The code is under the [MIT License](LICENSE). The FSL-105 dataset, and the sign model
+trained on it (`FSL/assets/models/fsl105/`), are under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit Isaiah Jassen Tupal,
+[FSL-105](https://data.mendeley.com/datasets/48y2y99mb9/2).
